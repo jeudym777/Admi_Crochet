@@ -11,6 +11,9 @@ node_modules
 dist
 dist-ssr
 *.local
+.git_disabled
+.playwright-mcp
+functions/.wrangler
 
 # Editor directories and files
 .vscode/*
